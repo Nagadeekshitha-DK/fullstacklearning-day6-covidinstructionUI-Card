@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-card {
+    padding: 20px;
+    background-color: white;
+    border-color: #0967d219;
+    border-width: 40px;
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.part2-edit {
+    background-color: #0967d219;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.part2-edit-heading {
+    font-size: 15px;
+    padding: 5px;
+}
+
+.part2-edit-paragraph {
+    font-size: 12px;
+    color: #707070;
+    padding: 5px;
+
+}
+
+.image-edit {
+    padding: 5px;
+}
+
+.part3-edit-heading {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.bg-dry-cough {
+    background-color: #3ebd93;
+    width: 80px;
+    height: 90px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 60px;
+}
+
+.bg-dry-cough-para {
+    color: white;
+    font-size: 14px;
+}
+
+.bg-fever {
+    background-color: #e668a7;
+    width: 80px;
+    height: 90px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 60px;
+}
+
+.bg-headache {
+    background-color: #a368fc;
+    width: 80px;
+    height: 90px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.bg-videos {
+    background-color: #e12d3919;
+}
